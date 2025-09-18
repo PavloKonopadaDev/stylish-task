@@ -1,0 +1,21 @@
+{
+"chooseProducts":"Choose Products",
+"makePayments":"Make Payment",
+"getYourOrder":"Get Your Order",
+"onboardingText":"Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
+"welcomeBack":"Welcome Back!",
+"email":"Email",
+"password":"Password",
+"confirmPassword":"Confirm Password",
+"login": "Login",
+"createAnAccount":"Create Account",
+"alreadyHaveAnAccount":"I Already Have an Account",
+"signUp":"Sign Up",
+"setUpAnAccount":"Set up account",
+"enterAnyText":"Enter any text",
+"finish":"Finish",
+"logOut":"Log out",
+"testCompleted":"Test completed",
+"youAreSignedInAs":"You are signed in as:",
+"yourTextIs":"Your text is:"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#F83758</color>
+    <color name="black">#000000</color>
+    <color name="secondaryGrey">#A8A8A9</color>
+    <color name="lightGrey">#C4C4C4</color>
+    <color name="grey">#DDDDDD</color>
+
+
+
+</resources>

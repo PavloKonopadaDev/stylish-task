@@ -1,0 +1,93 @@
+name: stylish_task
+description: "Stylish test app"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+
+
+  # UI & Navigation
+  cupertino_icons: ^1.0.8
+  go_router: ^14.8.1
+
+  # State Management & DI
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.6.1
+  get_it: ^7.7.0
+  injectable: ^2.5.0
+
+  # Storage (minimal)
+  shared_preferences: ^2.3.3
+
+  # Firebase
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # Serialization
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+  # Code Generation
+  build_runner: ^2.5.4
+  riverpod_generator: ^2.6.3
+  injectable_generator: ^2.6.2
+  json_serializable: ^6.9.0
+  freezed: ^2.5.7
+  flutter_gen_runner: ^5.3.2
+  flutter_native_splash: ^2.3.2
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/colors/
+    - assets/images/
+    - assets/
+
+flutter_gen:
+  output: lib/generated/assets/
+  line_length: 100
+  colors:
+    inputs:
+      - assets/colors/colors.xml
+
+  assets:
+    enabled: true
+    outputs:
+      package_parameter_enabled: false
+      class_name: IconAssets
+  integrations:
+    flutter_svg: true
+
+flutter_native_splash:
+  # Platform settings
+  ios: true
+  web: false
+  android: true
+  color: "#FFFFFF"
+
+  image_ios: "assets/images/splash_screen_image.png"
+  color_ios: "#FFFFFF"
+  ios_content_mode: "scaleAspectFill"
+  
+  image_android: "assets/images/background_white.png"
+  color_android: "#FFFFFF"
+  android_12:
+
+    image: "assets/images/background_white.png"
